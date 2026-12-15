@@ -15,12 +15,12 @@ jobs:
     name: Gerar SVG da cobrinha
     runs-on: ubuntu-latest
     steps:
+      # cores da Underbug: fundo #0b0c10, verde #0fd996
       - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?color_snake=#0fd996&color_dots=#161b22,#064e3b,#047857,#059669,#0fd996&color_background=#0b0c10
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
