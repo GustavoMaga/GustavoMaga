@@ -15,10 +15,10 @@
 <text x="200" y="106" xml:space="preserve"><tspan fill="#00d2ff" font-weight="bold">Cargo</tspan><tspan fill="#9ca3af">: </tspan><tspan fill="#e6efeb">Fundador &amp; CTO @ Underbug</tspan></text>
 <text x="200" y="128" xml:space="preserve"><tspan fill="#00d2ff" font-weight="bold">Foco</tspan><tspan fill="#9ca3af">: </tspan><tspan fill="#e6efeb">Segurança cibernética B2B + software</tspan></text>
 <text x="200" y="150" xml:space="preserve"><tspan fill="#00d2ff" font-weight="bold">Uptime</tspan><tspan fill="#9ca3af">: </tspan><tspan fill="#e6efeb">8 anos no GitHub (desde 2018)</tspan></text>
-<text x="200" y="172" xml:space="preserve"><tspan fill="#00d2ff" font-weight="bold">Atividade</tspan><tspan fill="#9ca3af">: </tspan><tspan fill="#e6efeb">1232 contribuições nos últimos 12 meses</tspan></text>
-<text x="200" y="194" xml:space="preserve"><tspan fill="#00d2ff" font-weight="bold">PRs</tspan><tspan fill="#9ca3af">: </tspan><tspan fill="#e6efeb">302 pull requests abertos por mim</tspan></text>
+<text x="200" y="172" xml:space="preserve"><tspan fill="#00d2ff" font-weight="bold">Atividade</tspan><tspan fill="#9ca3af">: </tspan><tspan fill="#e6efeb">1238 contribuições nos últimos 12 meses</tspan></text>
+<text x="200" y="194" xml:space="preserve"><tspan fill="#00d2ff" font-weight="bold">PRs</tspan><tspan fill="#9ca3af">: </tspan><tspan fill="#e6efeb">303 pull requests abertos por mim</tspan></text>
 <text x="200" y="216" xml:space="preserve"><tspan fill="#00d2ff" font-weight="bold">Issues</tspan><tspan fill="#9ca3af">: </tspan><tspan fill="#e6efeb">145 issues criadas</tspan></text>
-<text x="200" y="238" xml:space="preserve"><tspan fill="#00d2ff" font-weight="bold">Repos</tspan><tspan fill="#9ca3af">: </tspan><tspan fill="#e6efeb">28 repositórios (públicos + privados)</tspan></text>
+<text x="200" y="238" xml:space="preserve"><tspan fill="#00d2ff" font-weight="bold">Repos</tspan><tspan fill="#9ca3af">: </tspan><tspan fill="#e6efeb">29 repositórios (públicos + privados)</tspan></text>
 <text x="200" y="260" fill="#9ca3af"></text>
 <text x="200" y="282" fill="#0fd996" font-weight="bold">Linguagens (por volume de código)</text>
 <text x="200" y="306" fill="#e6efeb">TypeScript</text>
@@ -43,7 +43,7 @@
 <text x="692" y="402" fill="#9ca3af"> 3.6%</text>
 <text x="200" y="426" fill="#e6efeb">Shell</text>
 <rect x="320" y="415" width="360" height="12" fill="#161b22"/>
-<rect x="320" y="415" width="8" height="12" fill="#0fd996"/>
+<rect x="320" y="415" width="7" height="12" fill="#0fd996"/>
 <text x="692" y="426" fill="#9ca3af"> 2.1%</text>
 <text x="200" y="450" fill="#e6efeb">CSS</text>
 <rect x="320" y="439" width="360" height="12" fill="#161b22"/>
@@ -57,5 +57,5 @@
 <rect x="340" y="466" width="28" height="14" fill="#a855f7"/>
 <rect x="368" y="466" width="28" height="14" fill="#00d2ff"/>
 <rect x="396" y="466" width="28" height="14" fill="#e6efeb"/>
-<text x="844" y="504" fill="#9ca3af" font-size="11" text-anchor="end">atualizado em 23/12/2026</text>
+<text x="844" y="504" fill="#9ca3af" font-size="11" text-anchor="end">atualizado em 24/12/2026</text>
 </svg>
