@@ -12,6 +12,20 @@
 [![Instagram](https://img.shields.io/badge/instagram-0b0c10?style=flat-square&logo=instagram&logoColor=0fd996)](https://www.instagram.com/gusta.magal)
 [![E-mail](https://img.shields.io/badge/e--mail-0b0c10?style=flat-square&logo=maildotru&logoColor=0fd996)](mailto:gustavo.ribeiro@underbug.com.br)
 
+Oi, sou o Gustavo, fundador e CTO da **[Underbug](https://underbug.com.br)**, onde construímos SaaS para segurança da informação. Hoje meu foco principal é o **RapinaEyes**, nosso console de gestão de vulnerabilidades: ele cruza os ativos do cliente com as CVEs publicadas e mostra primeiro o que precisa ser corrigido.
+
+```console
+gustavo@underbug:~$ cat /etc/empresa
+```
+
+<a href="https://underbug.com.br"><img src="assets/underbug.svg" alt="Underbug: SaaS para segurança da informação. Gustavo é fundador e CTO. Produto: RapinaEyes" width="100%" /></a>
+
+```console
+gustavo@underbug:~/projetos$ cat rapinaeyes/README
+```
+
+<a href="https://underbug.com.br"><img src="assets/rapinaeyes.svg" alt="RapinaEyes, projeto principal: ativos, CVEs (NVD, KEV, EPSS), prioridade por risco e remediação. Em produção, fase de testes; multi-tenant em andamento" width="100%" /></a>
+
 ```console
 gustavo@underbug:~$ neofetch
 ```
@@ -29,3 +43,5 @@ gustavo@underbug:~$ ./snake --contribuicoes
 ```
 
 ![snake](https://raw.githubusercontent.com/GustavoMaga/GustavoMaga/output/github-contribution-grid-snake.svg)
+
+<p align="center"><sub>Brasil &nbsp;·&nbsp; Fundador &amp; CTO na Underbug &nbsp;·&nbsp; cada imagem aqui é um SVG gerado por script, no visual de terminal da Underbug</sub></p>
